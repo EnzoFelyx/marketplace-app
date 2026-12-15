@@ -10,7 +10,10 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.anonymous.marketplace-app",
-      "appleTeamId": "8T52SZS49C"
+      "appleTeamId": "8T52SZS49C",
+      "infoPlist": {
+        "OneSignal_suppress_launch_urls": true
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -32,6 +35,12 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
+      [
+        "onesignal-expo-plugin",
+        {
+          "mode": "development"
+        }
+      ],
       "expo-router",
       "expo-status-bar",
       [

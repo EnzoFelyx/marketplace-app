@@ -5,7 +5,7 @@ A React Native marketplace app built on MVVM architecture, Zustand, and TanStack
 [Português](README.md) · **English**
 
 ![Expo](https://img.shields.io/badge/Expo-57-000020?logo=expo&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-0.86-61DAFB?logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-5.0-2B2B2B)
 ![React Query](https://img.shields.io/badge/React_Query-5.101-FF4154?logo=reactquery&logoColor=white)
@@ -41,13 +41,13 @@ The project was a deliberate architecture exercise: separating presentation from
 
 | Technology | Version | Role in the project |
 |------------|---------|---------------------|
-| React Native | 0.86.0 | Application foundation |
-| Expo | ~57.0.7 | Platform and build |
-| Expo Router | ~57.0.7 | File-based routing, with public and private routes |
+| React Native | 0.88.2 | Application foundation |
+| Expo | ~58.1.3 | Platform and build |
+| Expo Router | ~58.1.0 | File-based routing, with public and private routes |
 | TypeScript | ~6.0.3 | Static typing, including the View/ViewModel contract |
 | Zustand | ^5.0.14 | Client state (session, cart, filters, UI) |
 | TanStack React Query | ^5.101.4 | Server state: caching, revalidation, and pagination |
-| Reanimated | ^4.5.2 | Animations running on the UI thread |
+| Reanimated | 4.7.1 | Animations running on the UI thread |
 | NativeWind | ^4.2.6 | Utility styling with Tailwind |
 | React Hook Form + Yup | ^7.83.0 / ^1.7.1 | Forms and schema validation |
 

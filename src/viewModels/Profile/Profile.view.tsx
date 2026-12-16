@@ -84,7 +84,7 @@ export const ProfileView: React.FC<ReturnType<typeof useProfileViewModel>> = ({
                     placeholder="Sua nova senha"
                 />
 
-                <Button className="mt-6" onPress={onSubmit} isLoading={isSubmitting}>
+                <Button className="mt-6" onPress={() => onSubmit()} isLoading={isSubmitting}>
                     Atualizar cadastro
                 </Button>
             </View>

@@ -1,6 +1,6 @@
 import { colors } from "@/styles/colors"
 import { useRef, useState } from "react"
-import { BlurEvent, FocusEvent, TextInput } from "react-native"
+import { BlurEvent, FocusEvent, TextInputInstance, TextInputProps } from "react-native"
 
 interface Props {
     isError?: boolean
@@ -10,7 +10,7 @@ interface Props {
     onFocus?: (e: FocusEvent) => void
     onBlur?: (e: BlurEvent) => void
     mask?: (text: string) => string | void
-    onChangeText?: (text: string) => string | void
+    onChangeText?: TextInputProps["onChangeText"]
     value?: string
 }
 
@@ -29,7 +29,7 @@ export const useInputViewModel = ({
     const [showPassword, setShowPassword] = useState(secureTextEntry)
     const [isFocused, setIsFocused] = useState(false)
 
-    const inputRef = useRef<TextInput>(null)
+    const inputRef = useRef<TextInputInstance>(null)
 
     const handlePasswordToggle = () => {
         setShowPassword((prev) => !prev)

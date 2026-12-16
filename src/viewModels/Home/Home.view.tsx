@@ -33,7 +33,7 @@ export const HomeView: FC<ReturnType<typeof useHomeViewModel>> = ({
                     alignItems: "flex-start"
                 }}
                 renderItem={({ item }) => <ProductCard product={item} />}
-                ListEmptyComponent={isInitialLoading ? <ProductCardSkeletonList /> : null}
+                ListEmptyComponent={isInitialLoading ? <ProductCardSkeletonList /> : undefined}
                 ListFooterComponent={<Footer isLoading={Boolean(hasNextPage && isFetchingNextPage)} />}
                 keyExtractor={({ id }) => `product-list-item-${id}`}
                 refreshControl={<RefreshControl

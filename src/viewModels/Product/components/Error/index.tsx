@@ -14,7 +14,7 @@ export const Error = () => {
 
             <Button
                 className="mt-6"
-                onPress={router.back}>
+                onPress={() => router.back()}>
                 Volta
             </Button>
         </View>

@@ -84,7 +84,7 @@ export const RegisterView: React.FC<ReturnType<typeof useRegisterViewModal>> = (
 
                 <Button
                     className="mt-6"
-                    onPress={onSubmit}
+                    onPress={() => onSubmit()}
                     rightIcon="arrow-forward"
                 >
                     Cadastrar

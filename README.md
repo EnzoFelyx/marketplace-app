@@ -5,7 +5,7 @@ Aplicativo mobile de marketplace em React Native, construído sobre arquitetura 
 **Português** · [English](README.en.md)
 
 ![Expo](https://img.shields.io/badge/Expo-57-000020?logo=expo&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-0.86-61DAFB?logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-5.0-2B2B2B)
 ![React Query](https://img.shields.io/badge/React_Query-5.101-FF4154?logo=reactquery&logoColor=white)
@@ -41,13 +41,13 @@ O projeto foi um exercício deliberado de arquitetura: separar apresentação de
 
 | Tecnologia | Versão | Papel no projeto |
 |------------|--------|------------------|
-| React Native | 0.86.0 | Base do aplicativo |
-| Expo | ~57.0.7 | Plataforma e build |
-| Expo Router | ~57.0.7 | Roteamento por arquivos, com rotas públicas e privadas |
+| React Native | 0.88.2 | Base do aplicativo |
+| Expo | ~58.1.3 | Plataforma e build |
+| Expo Router | ~58.1.0 | Roteamento por arquivos, com rotas públicas e privadas |
 | TypeScript | ~6.0.3 | Tipagem estática, incluindo o contrato entre View e ViewModel |
 | Zustand | ^5.0.14 | Estado de cliente (sessão, carrinho, filtros, UI) |
 | TanStack React Query | ^5.101.4 | Estado de servidor: cache, revalidação e paginação |
-| Reanimated | ^4.5.2 | Animações executadas na UI thread |
+| Reanimated | 4.7.1 | Animações executadas na UI thread |
 | NativeWind | ^4.2.6 | Estilos utilitários com Tailwind |
 | React Hook Form + Yup | ^7.83.0 / ^1.7.1 | Formulários e validação por schema |
 

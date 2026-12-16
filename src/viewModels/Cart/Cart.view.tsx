@@ -23,7 +23,7 @@ export const CartView: FC<ReturnType<typeof useCartViewModel>> = ({
                 ListEmptyComponent={<EmptyCart />}
                 ListHeaderComponent={<CartHeader />}
                 ListFooterComponent={products.length > 0 ?
-                    <CartFooter openCartBottomSheet={openCartBottomSheet} /> : null
+                    <CartFooter openCartBottomSheet={openCartBottomSheet} /> : undefined
                 }
                 contentContainerClassName="px-[16px]"
             />

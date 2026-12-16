@@ -81,7 +81,7 @@ export const ProfileView: React.FC<ReturnType<typeof useProfileViewModel>> = ({
                     label="NOVA SENHA"
                     leftIcon="lock-closed-outline"
                     secureTextEntry
-                    placeholder="Sua sova senha"
+                    placeholder="Sua nova senha"
                 />
 
                 <Button className="mt-6" onPress={onSubmit} isLoading={isSubmitting}>

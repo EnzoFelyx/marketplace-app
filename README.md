@@ -16,6 +16,16 @@ Aplicativo mobile de marketplace em React Native, construído sobre arquitetura 
 
 O vídeo percorre o fluxo completo: login, catálogo com scroll infinito, busca e filtros, skeleton loading, detalhes e avaliação de produto, carrinho, o flip 3D do cartão de crédito no checkout e o histórico de pedidos.
 
+## Telas
+
+| Catálogo | Produto | Avaliações | Carrinho |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/catalogo.png" width="200" alt="Catálogo com busca e filtros"> | <img src="docs/screenshots/produto.png" width="200" alt="Detalhes do produto"> | <img src="docs/screenshots/avaliacoes.png" width="200" alt="Avaliações do produto"> | <img src="docs/screenshots/carrinho.png" width="200" alt="Carrinho"> |
+
+| Cartão | Cartão no CVV | Pedidos | Perfil |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/cartao.png" width="200" alt="Cadastro do cartão"> | <img src="docs/screenshots/cartao-cvv.png" width="200" alt="Cartão virado ao focar o CVV"> | <img src="docs/screenshots/pedidos.png" width="200" alt="Histórico de pedidos"> | <img src="docs/screenshots/perfil.png" width="200" alt="Perfil do usuário"> |
+
 ## Sobre o Projeto
 
 Marketplace mobile que cobre o ciclo completo de compra — catálogo, produto, carrinho, pagamento e pedidos — consumindo uma API REST com autenticação JWT e refresh token.

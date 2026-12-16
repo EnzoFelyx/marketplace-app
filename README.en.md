@@ -16,6 +16,16 @@ A React Native marketplace app built on MVVM architecture, Zustand, and TanStack
 
 The video walks through the full flow: login, catalog with infinite scroll, search and filters, skeleton loading, product details and reviews, cart, the 3D credit card flip at checkout, and order history.
 
+## Screenshots
+
+| Catalog | Product | Reviews | Cart |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/catalogo.png" width="200" alt="Catalog with search and filters"> | <img src="docs/screenshots/produto.png" width="200" alt="Product details"> | <img src="docs/screenshots/avaliacoes.png" width="200" alt="Product reviews"> | <img src="docs/screenshots/carrinho.png" width="200" alt="Cart"> |
+
+| Card | Card on CVV | Orders | Profile |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/cartao.png" width="200" alt="Adding a credit card"> | <img src="docs/screenshots/cartao-cvv.png" width="200" alt="Card flipped when the CVV is focused"> | <img src="docs/screenshots/pedidos.png" width="200" alt="Order history"> | <img src="docs/screenshots/perfil.png" width="200" alt="User profile"> |
+
 ## About the Project
 
 A mobile marketplace covering the complete purchase cycle — catalog, product, cart, payment, and orders — consuming a REST API with JWT authentication and refresh tokens.

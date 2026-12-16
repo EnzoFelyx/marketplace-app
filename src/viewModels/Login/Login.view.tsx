@@ -38,7 +38,7 @@ export const LoginView: FC<ReturnType<typeof useLoginViewModel>> = ({ control, o
                         placeholder="Sua senha"
                     />
 
-                    <Button className="mt-6" onPress={onSubmit} rightIcon="arrow-forward">
+                    <Button className="mt-6" onPress={() => onSubmit()} rightIcon="arrow-forward">
                         Login
                     </Button>
 

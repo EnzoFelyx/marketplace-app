@@ -107,7 +107,7 @@ export const CardBottomSheetView: FC<ReturnType<typeof useCardBottomSheetViewMod
                     </View>
 
                     <View className="flex-1">
-                        <Button onPress={handleCreateCreditCard}>
+                        <Button onPress={() => handleCreateCreditCard()}>
                             Salvar
                         </Button>
                     </View>

@@ -14,7 +14,7 @@ export const HeaderProfile: FC<Props> = ({ handleLogout }) => {
         <View className="flex-row justify-between items-center py-3 border-shape">
             <TouchableOpacity
                 className="flex-row items-center gap-1"
-                onPress={router.back}
+                onPress={() => router.back()}
             >
                 <Ionicons name="arrow-back" color={colors["purple-base"]} size={24} />
                 <Text className="text-base text-purple-base">Voltar</Text>

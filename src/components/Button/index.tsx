@@ -48,7 +48,7 @@ export const Button: FC<Props> = ({
     }
 
     return (
-        <TouchableOpacity className={styles.base({className})} {...rest}>
+        <TouchableOpacity className={styles.base({className})} disabled={isLoading} {...rest}>
             {renderContent()}
         </TouchableOpacity>
     )

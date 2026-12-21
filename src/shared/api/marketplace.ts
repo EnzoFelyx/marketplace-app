@@ -1,4 +1,3 @@
-import AsyncStorage from "@react-native-async-storage/async-storage";
 import axios, { AxiosInstance } from "axios";
 import { useUserStore } from "../store/user-store";
 
@@ -35,18 +34,12 @@ export class MarketPlaceApiClient {
 
     private setupInterceptors() {
 
-        this.instance.interceptors.request.use(async (config) => {
+        this.instance.interceptors.request.use((config) => {
 
-            const userData = await AsyncStorage.getItem("marketplace-auth")
+            const { token } = useUserStore.getState()
 
-            if (userData) {
-                const { state: {
-                    token
-                } } = JSON.parse(userData)
-
-                if (token) {
-                    config.headers.Authorization = `Bearer ${token}`
-                }
+            if (token) {
+                config.headers.Authorization = `Bearer ${token}`
             }
 
             return config
@@ -63,13 +56,7 @@ export class MarketPlaceApiClient {
                     this.isRefresing = true
 
                     try {
-                        const userData = await AsyncStorage.getItem("marketplace-auth")
-
-                        if (!userData) {
-                            throw new Error("Usuário não autenticado")
-                        }
-
-                        const { state: { refreshToken } } = JSON.parse(userData)
+                        const { refreshToken, updateTokens } = useUserStore.getState()
 
                         if (!refreshToken) {
                             throw new Error("Refresh Token não encontrado")
@@ -79,14 +66,11 @@ export class MarketPlaceApiClient {
                             refreshToken
                         })
 
-                        const currentUserData = JSON.parse(userData)
-
-                        currentUserData.state.token = response.token
-                        currentUserData.state.refresh = response.refreshToken
-
-                        await AsyncStorage.setItem("marketplace-auth", JSON.stringify(currentUserData))
-
-                        originalRequest.headers.Authorization = `Bearer${response.token}`
+                        // A store persiste os tokens, e o interceptor de request lê o token novo dela ao repetir
+                        updateTokens({
+                            token: response.token,
+                            refreshToken: response.refreshToken
+                        })
 
                         return this.instance(originalRequest)
 

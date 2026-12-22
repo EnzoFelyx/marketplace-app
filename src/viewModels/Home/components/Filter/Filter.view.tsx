@@ -39,7 +39,7 @@ export const FilterView: FC<ReturnType<typeof useFilterViewModel>> = ({
                 <View className="flex-row mb-4 w-[100%]">
                     <View className="flex-1">
                         <Input
-                            onChangeText={(text) => handleValueMinChange(Number(text))}
+                            onChangeText={handleValueMinChange}
                             placeholder="De"
                             keyboardType="numeric"
                             containerClassName="w-[90%]"
@@ -49,7 +49,7 @@ export const FilterView: FC<ReturnType<typeof useFilterViewModel>> = ({
                     <View className="flex-1">
                         <Input
                             placeholder="De"
-                            onChangeText={(text) => handleValueMaxChange(Number(text))}
+                            onChangeText={handleValueMaxChange}
                             keyboardType="numeric"
                             containerClassName="w-[90%]"
                         />

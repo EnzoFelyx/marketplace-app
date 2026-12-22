@@ -12,7 +12,7 @@ interface FilterProps {
     FilterState: FilterState
     updateFilter: (props: {
         key: keyof FilterState
-        value: string | number | number[]
+        value: string | number | number[] | null
     }) => void
     resetFilter: () => void
     applieFilter: () => void

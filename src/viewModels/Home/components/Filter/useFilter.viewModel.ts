@@ -2,6 +2,14 @@ import { useGetProductCategoriesQuery } from "@/shared/queries/product/use-get-p
 import { useBottomSheetStore } from "@/shared/store/bottomsheet-store"
 import { useFilterStore } from "@/shared/store/use-filter-store"
 
+// Campo vazio ou inválido significa "sem limite"; Number("") viraria um limite de R$ 0.
+const parsePrice = (text: string) => {
+    const normalized = text.trim().replace(",", ".")
+    const price = Number(normalized)
+
+    return normalized === "" || Number.isNaN(price) ? null : price
+}
+
 export const useFilterViewModel = () => {
 
     const {
@@ -19,12 +27,12 @@ export const useFilterViewModel = () => {
 
     const { close } = useBottomSheetStore()
 
-    const handleValueMaxChange = (value: number) => {
-        updateFilter({ key: "valueMax", value })
+    const handleValueMaxChange = (text: string) => {
+        updateFilter({ key: "valueMax", value: parsePrice(text) })
     }
 
-    const handleValueMinChange = (value: number) => {
-        updateFilter({ key: "valueMin", value })
+    const handleValueMinChange = (text: string) => {
+        updateFilter({ key: "valueMin", value: parsePrice(text) })
     }
 
     const handleCategoryToggle = (categoryId: number) => {

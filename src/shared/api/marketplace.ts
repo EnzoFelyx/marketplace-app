@@ -1,4 +1,5 @@
 import axios, { AxiosInstance, InternalAxiosRequestConfig } from "axios";
+import { sessionService } from "../services/session.service";
 import { useUserStore } from "../store/user-store";
 
 const getBaseUrl = () => {
@@ -122,12 +123,10 @@ export class MarketPlaceApiClient {
         }
     }
 
-    private async handleUnauthorized() {
-
-        const { logout } = useUserStore.getState()
+    private handleUnauthorized() {
 
         delete this.instance.defaults.headers.common["Authorization"]
-        logout()
+        sessionService.endSession()
 
     }
 }

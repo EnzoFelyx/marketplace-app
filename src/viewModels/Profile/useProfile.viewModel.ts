@@ -2,8 +2,7 @@ import { useImage } from "@/shared/hooks/useImage"
 import { useModal } from "@/shared/hooks/useModal"
 import { useUploadAvatarMutation } from "@/shared/queries/auth/use-upload-avatar.mutation"
 import { useUpdateProfileMutation } from "@/shared/queries/profile/use-update.profile.mutation"
-import { localNotificationsService } from "@/shared/services/local-notifications.service"
-import { useCartStore } from "@/shared/store/cart-store"
+import { sessionService } from "@/shared/services/session.service"
 import { useModalStore } from "@/shared/store/modal-store"
 import { useUserStore } from "@/shared/store/user-store"
 import { phoneMask, unmaskPhone } from "@/shared/utils/phone-mask"
@@ -14,11 +13,9 @@ import { ProfileFormData, profileScheme } from "./profile.scheme"
 
 export const useProfileViewModel = () => {
 
-    const { user, logout } = useUserStore()
+    const { user } = useUserStore()
 
     const updateProfileData = useUpdateProfileMutation()
-
-    const { products, clearCart } = useCartStore()
 
     const uploadAvatarMutation = useUploadAvatarMutation()
 
@@ -72,9 +69,7 @@ export const useProfileViewModel = () => {
             {
                 variant: "danger",
                 onPress: () => {
-                    logout()
-                    products.forEach(({ id }) => localNotificationsService.cancelCartReminder(id))
-                    clearCart()
+                    sessionService.endSession()
                     closeModal()
                 },
                 text: "Sair"

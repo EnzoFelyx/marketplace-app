@@ -1,13 +1,12 @@
 import { Modal } from '@/components/Modal';
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { queryClient } from '@/shared/queries/query-client';
+import { QueryClientProvider } from '@tanstack/react-query';
 import { Stack } from "expo-router";
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import ToastManeger from 'toastify-react-native';
 import '../styles/global.css';
 import { useNotifications } from '@/shared/hooks/useNotifications';
 import { useOneSignalSetup } from '@/shared/hooks/useOneSignal';
-
-const queryClient = new QueryClient()
 
 export default function RootLayout() {
 

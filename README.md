@@ -4,6 +4,7 @@ Aplicativo mobile de marketplace em React Native, construído sobre arquitetura 
 
 **Português** · [English](README.en.md)
 
+[![CI](https://github.com/EnzoFelyx/marketplace-app/actions/workflows/ci.yml/badge.svg)](https://github.com/EnzoFelyx/marketplace-app/actions/workflows/ci.yml)
 ![Expo](https://img.shields.io/badge/Expo-57-000020?logo=expo&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
@@ -126,6 +127,15 @@ yarn android   # executa no Android
 yarn ios       # executa no iOS (apenas macOS)
 yarn web       # executa na web
 ```
+
+### Testes
+
+```bash
+yarn typecheck   # checagem de tipos
+yarn test        # testes com Jest (jest-expo) e React Native Testing Library
+```
+
+A suíte cobre as regras e a store do carrinho, a formatação (preço, telefone, nota e cartão) e o fluxo de filtros do catálogo, simulando só a fronteira com a API. O [GitHub Actions](.github/workflows/ci.yml) roda os dois comandos a cada push.
 
 ## Arquitetura em Detalhe
 
@@ -459,10 +469,8 @@ src/
 
 ## Próximos Passos
 
-Lacunas conhecidas, na ordem em que pretendo resolvê-las:
+Lacuna conhecida, que pretendo resolver em seguida:
 
-- **Testes** — o desenho já isola a lógica em hooks e funções puras; falta a suíte. Começaria por `cart.service`, pelos ViewModels de formatação e pelo fluxo de filtros.
-- **CI** — GitHub Actions rodando type-check e testes a cada push.
 - **Build distribuível** — EAS Build gerando um APK para download direto, dispensando clonar o repositório e subir o backend só para ver o app rodando.
 
 ## Autor

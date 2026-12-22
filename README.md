@@ -475,9 +475,9 @@ Lacuna conhecida, que pretendo resolver em seguida:
 
 ## Autor
 
-**Enzo Felix** — Mobile Developer
+**Enzo Felix** — Engenheiro de software com foco em IA
 
-[GitHub](https://github.com/EnzoFelyx) · [LinkedIn](https://www.linkedin.com/in/enzofelyx/) · [enzofelyx@gmail.com](mailto:enzofelyx@gmail.com)
+[Portfólio](https://enzofelyx-dev.vercel.app) · [GitHub](https://github.com/EnzoFelyx) · [LinkedIn](https://www.linkedin.com/in/enzofelyx/) · [enzofelyx@gmail.com](mailto:enzofelyx@gmail.com)
 
 ---
 

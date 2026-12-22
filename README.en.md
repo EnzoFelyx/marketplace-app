@@ -469,7 +469,13 @@ src/
 
 ## Roadmap
 
-Known gap, which I intend to address next:
+These are long-term goals: this is a demo project, and this is where I would take it.
+
+- **AI shopper** — you ask for "a home office under R$ 2,000", and an agent searches the catalog, compares reviews and builds the cart. You just confirm.
+- **Products in your space** — see an item at real size in your living room, with augmented reality, before buying it.
+- **Live group shopping** — a cart shared in real time: friends vote on the items, and each one pays their share.
+
+### Known gaps
 
 - **Distributable build** — EAS Build producing an APK for direct download, so nobody has to clone the repo and start a backend just to see the app running.
 

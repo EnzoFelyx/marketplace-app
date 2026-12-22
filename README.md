@@ -469,7 +469,13 @@ src/
 
 ## Próximos Passos
 
-Lacuna conhecida, que pretendo resolver em seguida:
+São objetivos de longo prazo: este é um projeto de demonstração, e é para cá que eu o levaria.
+
+- **Comprador com IA** — a pessoa pede "monte um home office até R$ 2.000", e um agente busca no catálogo, compara as avaliações e monta o carrinho. Ela só confirma.
+- **Produto no seu espaço** — ver o item em tamanho real na sala, com realidade aumentada, antes de comprar.
+- **Compra em grupo ao vivo** — um carrinho compartilhado em tempo real: os amigos votam nos itens, e cada um paga a sua parte.
+
+### Lacunas conhecidas
 
 - **Build distribuível** — EAS Build gerando um APK para download direto, dispensando clonar o repositório e subir o backend só para ver o app rodando.
 

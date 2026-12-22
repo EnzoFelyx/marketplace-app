@@ -4,6 +4,7 @@ A React Native marketplace app built on MVVM architecture, Zustand, and TanStack
 
 [Português](README.md) · **English**
 
+[![CI](https://github.com/EnzoFelyx/marketplace-app/actions/workflows/ci.yml/badge.svg)](https://github.com/EnzoFelyx/marketplace-app/actions/workflows/ci.yml)
 ![Expo](https://img.shields.io/badge/Expo-57-000020?logo=expo&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)
@@ -126,6 +127,15 @@ yarn android   # run on Android
 yarn ios       # run on iOS (macOS only)
 yarn web       # run on the web
 ```
+
+### Tests
+
+```bash
+yarn typecheck   # type-check
+yarn test        # Jest (jest-expo) and React Native Testing Library
+```
+
+The suite covers the cart rules and store, formatting (price, phone, rating and card) and the catalog filter flow, mocking only the API boundary. [GitHub Actions](.github/workflows/ci.yml) runs both commands on every push.
 
 ## Architecture in Detail
 
@@ -459,10 +469,8 @@ src/
 
 ## Roadmap
 
-Known gaps, in the order I intend to address them:
+Known gap, which I intend to address next:
 
-- **Tests** — the design already isolates logic in hooks and pure functions; the suite is missing. I'd start with `cart.service`, the formatting ViewModels, and the filter flow.
-- **CI** — GitHub Actions running type-check and tests on every push.
 - **Distributable build** — EAS Build producing an APK for direct download, so nobody has to clone the repo and start a backend just to see the app running.
 
 ## Author

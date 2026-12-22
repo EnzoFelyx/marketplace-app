@@ -2,6 +2,7 @@ import { useImage } from "@/shared/hooks/useImage"
 import { useModal } from "@/shared/hooks/useModal"
 import { useUploadAvatarMutation } from "@/shared/queries/auth/use-upload-avatar.mutation"
 import { useUpdateProfileMutation } from "@/shared/queries/profile/use-update.profile.mutation"
+import { localNotificationsService } from "@/shared/services/local-notifications.service"
 import { useCartStore } from "@/shared/store/cart-store"
 import { useModalStore } from "@/shared/store/modal-store"
 import { useUserStore } from "@/shared/store/user-store"
@@ -17,7 +18,7 @@ export const useProfileViewModel = () => {
 
     const updateProfileData = useUpdateProfileMutation()
 
-    const { clearCart } = useCartStore()
+    const { products, clearCart } = useCartStore()
 
     const uploadAvatarMutation = useUploadAvatarMutation()
 
@@ -72,6 +73,7 @@ export const useProfileViewModel = () => {
                 variant: "danger",
                 onPress: () => {
                     logout()
+                    products.forEach(({ id }) => localNotificationsService.cancelCartReminder(id))
                     clearCart()
                     closeModal()
                 },

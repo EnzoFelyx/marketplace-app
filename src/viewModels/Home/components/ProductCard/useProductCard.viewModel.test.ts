@@ -5,8 +5,12 @@ const format = (product: Pick<ProductInterface, "name" | "averageRating">) =>
     useProductCardViewModel({ product: product as ProductInterface })
 
 describe("useProductCardViewModel", () => {
-    it("mantém nomes curtos inteiros", () => {
-        expect(format({ name: "Mouse sem fio", averageRating: 4 }).displayName).toBe("Mouse sem fio")
+    it.each([
+        ["curto", "Mouse sem fio"],
+        ["de 17 letras", "Teclado sem fio X"],
+        ["no limite de 22 letras", "Teclado mecânico preto"],
+    ])("mantém inteiro o nome %s", (_, name) => {
+        expect(format({ name, averageRating: 4 }).displayName).toBe(name)
     })
 
     it("corta nomes longos com reticências", () => {

@@ -40,11 +40,7 @@ export const useCartFooterViewModel = () => {
             productName: products[0].name
         })
 
-        products.forEach(({ id }) => {
-            localNotificationsService.cancelNotifications(
-                `${localNotificationsService.NOTIFICATION_IDS.CART_REMINDER}-${id}`
-            )
-        })
+        products.forEach(({ id }) => localNotificationsService.cancelCartReminder(id))
 
         clearCart()
     }

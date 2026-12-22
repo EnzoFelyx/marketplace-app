@@ -88,6 +88,9 @@ const scheduleCartReminder = async ({
   })
 }
 
+const cancelCartReminder = (productId: number) =>
+  cancelNotifications(`${NOTIFICATION_IDS.CART_REMINDER}-${productId}`)
+
 const scheduleFeedbackNotification = async ({
   productName,
   productId,
@@ -120,6 +123,7 @@ const scheduleFeedbackNotification = async ({
 
 export const localNotificationsService = {
   scheduleCartReminder,
+  cancelCartReminder,
   requestPermissions,
   setupNotificationChannel,
   scheduleFeedbackNotification,

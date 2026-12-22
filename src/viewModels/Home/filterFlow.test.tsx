@@ -51,8 +51,8 @@ describe("fluxo de filtros do catálogo", () => {
     it("só busca de novo quando o usuário aplica o rascunho", async () => {
         const result = await renderCatalog()
 
-        await act(async () => result.current.filter.handleValueMinChange(10))
-        await act(async () => result.current.filter.handleValueMaxChange(200))
+        await act(async () => result.current.filter.handleValueMinChange("10"))
+        await act(async () => result.current.filter.handleValueMaxChange("200"))
         await act(async () => result.current.filter.handleCategoryToggle(3))
         expect(result.current.filter.selectedCategories).toEqual([3])
         expect(mockGetProducts).toHaveBeenCalledTimes(1)
@@ -64,6 +64,24 @@ describe("fluxo de filtros do catálogo", () => {
             pagination: { page: 1, perPage: 10 },
             filters: { ...NO_FILTERS, categoryIds: [3], minValue: 10, maxValue: 200 },
         })
+    })
+
+    it.each([
+        ["apagado", "", undefined],
+        ["inválido", "abc", undefined],
+        ["com vírgula", "49,90", 49.9],
+    ])("trata o preço máximo %s", async (_, text, maxValue) => {
+        const result = await renderCatalog()
+
+        await act(async () => result.current.filter.handleCategoryToggle(3))
+        await act(async () => result.current.filter.handleValueMaxChange("200"))
+        await act(async () => result.current.filter.handleValueMaxChange(text))
+        await act(async () => result.current.filter.handleApplyFilters())
+
+        await waitFor(() => expect(mockGetProducts).toHaveBeenCalledTimes(2))
+        expect(mockGetProducts).toHaveBeenLastCalledWith(
+            expect.objectContaining({ filters: { ...NO_FILTERS, categoryIds: [3], maxValue } })
+        )
     })
 
     it("marca e desmarca categorias", async () => {

@@ -117,7 +117,7 @@ EXPO_PUBLIC_API_URL=http://localhost:3001
 EXPO_PUBLIC_API_URL=http://YOUR_LOCAL_IP:3001
 ```
 
-The variable is required — without it, [marketplace.ts](src/shared/api/marketplace.ts) fails on startup with a message explaining what to configure.
+The variable is required — without it, [connection.ts](src/shared/api/connection.ts) fails on startup with a message explaining what to configure.
 
 ### Running
 
@@ -125,8 +125,17 @@ The variable is required — without it, [marketplace.ts](src/shared/api/marketp
 yarn start     # development server
 yarn android   # run on Android
 yarn ios       # run on iOS (macOS only)
-yarn web       # run on the web
+yarn web       # in-browser demo, no API needed
+yarn build:demo # web version used in the portfolio (outputs dist-demo/)
 ```
+
+### Web version
+
+The same app runs in the browser with React Native Web, only as a demo in my [portfolio](https://enzofelyx-dev.vercel.app/apps/marketplace-app). The product is still the Android and iOS app.
+
+- **No server:** an Axios adapter ([demoAdapter.ts](src/web/api/demoAdapter.ts)) answers with the same routes and shapes as the API. The client, interceptors, services and React Query are the mobile ones.
+- **Data:** the catalog and photos come from the challenge API repository. Account, cart and orders stay in the browser; the password and the full card number are never stored.
+- **Native parts** are swapped only on the web, in `.web.ts` files and `src/web/` (wired in `metro.config.js`): bottom sheet, stack animation, notifications and OneSignal.
 
 ### Tests
 
@@ -135,7 +144,7 @@ yarn typecheck   # type-check
 yarn test        # Jest (jest-expo) and React Native Testing Library
 ```
 
-The suite covers the cart rules and store, formatting (price, phone, rating and card) and the catalog filter flow, mocking only the API boundary. [GitHub Actions](.github/workflows/ci.yml) runs both commands on every push.
+The suite covers the cart rules and store, formatting (price, phone, rating and card), the catalog filter flow, mocking only the API boundary, and the web demo API. [GitHub Actions](.github/workflows/ci.yml) runs both commands on every push.
 
 ## Architecture in Detail
 

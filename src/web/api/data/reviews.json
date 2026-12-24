@@ -1,0 +1,670 @@
+{
+  "users": [
+    {
+      "id": 101,
+      "name": "Alice Souza"
+    },
+    {
+      "id": 102,
+      "name": "Bruno Lima"
+    },
+    {
+      "id": 103,
+      "name": "Carla Mendes"
+    },
+    {
+      "id": 104,
+      "name": "Daniel Ribeiro"
+    },
+    {
+      "id": 105,
+      "name": "Elisa Martins"
+    },
+    {
+      "id": 106,
+      "name": "Felipe Santos"
+    },
+    {
+      "id": 107,
+      "name": "Gabriela Rocha"
+    },
+    {
+      "id": 108,
+      "name": "Henrique Alves"
+    },
+    {
+      "id": 109,
+      "name": "Isabela Nunes"
+    },
+    {
+      "id": 110,
+      "name": "João Carvalho"
+    },
+    {
+      "id": 111,
+      "name": "Karla Oliveira"
+    },
+    {
+      "id": 112,
+      "name": "Lucas Moreira"
+    }
+  ],
+  "reviews": [
+    {
+      "productId": 7,
+      "userId": 101,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-09-03T14:00:00Z"
+    },
+    {
+      "productId": 7,
+      "userId": 102,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-08-08T14:00:00Z"
+    },
+    {
+      "productId": 8,
+      "userId": 106,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-09-10T14:00:00Z"
+    },
+    {
+      "productId": 8,
+      "userId": 107,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-08-15T14:00:00Z"
+    },
+    {
+      "productId": 8,
+      "userId": 108,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-07-20T14:00:00Z"
+    },
+    {
+      "productId": 9,
+      "userId": 111,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-09-17T14:00:00Z"
+    },
+    {
+      "productId": 9,
+      "userId": 112,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-08-22T14:00:00Z"
+    },
+    {
+      "productId": 9,
+      "userId": 101,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-07-27T14:00:00Z"
+    },
+    {
+      "productId": 9,
+      "userId": 102,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-06-07T14:00:00Z"
+    },
+    {
+      "productId": 11,
+      "userId": 109,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-09-06T14:00:00Z"
+    },
+    {
+      "productId": 11,
+      "userId": 110,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-08-11T14:00:00Z"
+    },
+    {
+      "productId": 11,
+      "userId": 111,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-07-16T14:00:00Z"
+    },
+    {
+      "productId": 12,
+      "userId": 102,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-09-13T14:00:00Z"
+    },
+    {
+      "productId": 12,
+      "userId": 103,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-08-18T14:00:00Z"
+    },
+    {
+      "productId": 12,
+      "userId": 104,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-07-23T14:00:00Z"
+    },
+    {
+      "productId": 12,
+      "userId": 105,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-06-03T14:00:00Z"
+    },
+    {
+      "productId": 13,
+      "userId": 107,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-09-20T14:00:00Z"
+    },
+    {
+      "productId": 13,
+      "userId": 108,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-08-25T14:00:00Z"
+    },
+    {
+      "productId": 14,
+      "userId": 112,
+      "rating": 5,
+      "content": "Mountain bike leve e firme na trilha. Freios muito bons.",
+      "createdAt": "2026-09-27T14:00:00Z"
+    },
+    {
+      "productId": 14,
+      "userId": 101,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-08-07T14:00:00Z"
+    },
+    {
+      "productId": 14,
+      "userId": 102,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-07-12T14:00:00Z"
+    },
+    {
+      "productId": 14,
+      "userId": 103,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-06-17T14:00:00Z"
+    },
+    {
+      "productId": 15,
+      "userId": 105,
+      "rating": 5,
+      "content": "Talheres de excelente qualidade, muito elegantes na mesa!",
+      "createdAt": "2026-09-09T14:00:00Z"
+    },
+    {
+      "productId": 15,
+      "userId": 106,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-08-14T14:00:00Z"
+    },
+    {
+      "productId": 15,
+      "userId": 107,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-07-19T14:00:00Z"
+    },
+    {
+      "productId": 15,
+      "userId": 108,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-06-24T14:00:00Z"
+    },
+    {
+      "productId": 15,
+      "userId": 109,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-05-04T14:00:00Z"
+    },
+    {
+      "productId": 16,
+      "userId": 110,
+      "rating": 5,
+      "content": "Sofá muito confortável e bonito, combinou perfeitamente com a sala.",
+      "createdAt": "2026-09-16T14:00:00Z"
+    },
+    {
+      "productId": 16,
+      "userId": 111,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-08-21T14:00:00Z"
+    },
+    {
+      "productId": 16,
+      "userId": 112,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-07-26T14:00:00Z"
+    },
+    {
+      "productId": 17,
+      "userId": 103,
+      "rating": 5,
+      "content": "Azeite português de qualidade excepcional, sabor incrível!",
+      "createdAt": "2026-09-23T14:00:00Z"
+    },
+    {
+      "productId": 17,
+      "userId": 104,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-08-03T14:00:00Z"
+    },
+    {
+      "productId": 17,
+      "userId": 105,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-07-08T14:00:00Z"
+    },
+    {
+      "productId": 17,
+      "userId": 106,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-06-13T14:00:00Z"
+    },
+    {
+      "productId": 18,
+      "userId": 108,
+      "rating": 5,
+      "content": "Câmera excelente para quem está começando na fotografia.",
+      "createdAt": "2026-09-05T14:00:00Z"
+    },
+    {
+      "productId": 18,
+      "userId": 109,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-08-10T14:00:00Z"
+    },
+    {
+      "productId": 18,
+      "userId": 110,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-07-15T14:00:00Z"
+    },
+    {
+      "productId": 18,
+      "userId": 111,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-06-20T14:00:00Z"
+    },
+    {
+      "productId": 18,
+      "userId": 112,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-05-25T14:00:00Z"
+    },
+    {
+      "productId": 19,
+      "userId": 101,
+      "rating": 5,
+      "content": "Tênis muito confortável, uso todos os dias para caminhar.",
+      "createdAt": "2026-09-12T14:00:00Z"
+    },
+    {
+      "productId": 19,
+      "userId": 102,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-08-17T14:00:00Z"
+    },
+    {
+      "productId": 19,
+      "userId": 103,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-07-22T14:00:00Z"
+    },
+    {
+      "productId": 20,
+      "userId": 106,
+      "rating": 5,
+      "content": "Máquina de lavar potente, remove qualquer mancha das roupas.",
+      "createdAt": "2026-09-19T14:00:00Z"
+    },
+    {
+      "productId": 20,
+      "userId": 107,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-08-24T14:00:00Z"
+    },
+    {
+      "productId": 20,
+      "userId": 108,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-07-04T14:00:00Z"
+    },
+    {
+      "productId": 20,
+      "userId": 109,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-06-09T14:00:00Z"
+    },
+    {
+      "productId": 21,
+      "userId": 111,
+      "rating": 5,
+      "content": "Edição linda do Pequeno Príncipe, vale muito a pena ter.",
+      "createdAt": "2026-09-26T14:00:00Z"
+    },
+    {
+      "productId": 21,
+      "userId": 112,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-08-06T14:00:00Z"
+    },
+    {
+      "productId": 21,
+      "userId": 101,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-07-11T14:00:00Z"
+    },
+    {
+      "productId": 21,
+      "userId": 102,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-06-16T14:00:00Z"
+    },
+    {
+      "productId": 21,
+      "userId": 103,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-05-21T14:00:00Z"
+    },
+    {
+      "productId": 22,
+      "userId": 104,
+      "rating": 4,
+      "content": "TV com imagem perfeita e muitas opções de streaming.",
+      "createdAt": "2026-09-08T14:00:00Z"
+    },
+    {
+      "productId": 22,
+      "userId": 105,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-08-13T14:00:00Z"
+    },
+    {
+      "productId": 22,
+      "userId": 106,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-07-18T14:00:00Z"
+    },
+    {
+      "productId": 23,
+      "userId": 109,
+      "rating": 5,
+      "content": "Cafeteira prática e rápida, café sempre perfeito pela manhã.",
+      "createdAt": "2026-09-15T14:00:00Z"
+    },
+    {
+      "productId": 23,
+      "userId": 110,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-08-20T14:00:00Z"
+    },
+    {
+      "productId": 23,
+      "userId": 111,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-07-25T14:00:00Z"
+    },
+    {
+      "productId": 23,
+      "userId": 112,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-06-05T14:00:00Z"
+    },
+    {
+      "productId": 24,
+      "userId": 102,
+      "rating": 4,
+      "content": "Protetor solar que não deixa a pele oleosa, muito bom!",
+      "createdAt": "2026-09-22T14:00:00Z"
+    },
+    {
+      "productId": 24,
+      "userId": 103,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-08-27T14:00:00Z"
+    },
+    {
+      "productId": 24,
+      "userId": 104,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-07-07T14:00:00Z"
+    },
+    {
+      "productId": 24,
+      "userId": 105,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-06-12T14:00:00Z"
+    },
+    {
+      "productId": 24,
+      "userId": 106,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-05-17T14:00:00Z"
+    },
+    {
+      "productId": 25,
+      "userId": 107,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-09-04T14:00:00Z"
+    },
+    {
+      "productId": 25,
+      "userId": 108,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-08-09T14:00:00Z"
+    },
+    {
+      "productId": 26,
+      "userId": 112,
+      "rating": 5,
+      "content": "Excelente fone! O som é muito bom, especialmente os graves. A bateria realmente dura bastante tempo e é super confortável para usar por horas. Recomendo!",
+      "createdAt": "2026-09-11T14:00:00Z"
+    },
+    {
+      "productId": 26,
+      "userId": 101,
+      "rating": 4,
+      "content": "Bom custo-benefício. A qualidade do áudio é boa, mas já tive fones melhores. A função multipontos é útil para alternar entre celular e notebook.",
+      "createdAt": "2026-08-16T14:00:00Z"
+    },
+    {
+      "productId": 26,
+      "userId": 102,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-07-21T14:00:00Z"
+    },
+    {
+      "productId": 26,
+      "userId": 103,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-06-26T14:00:00Z"
+    },
+    {
+      "productId": 26,
+      "userId": 104,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-05-06T14:00:00Z"
+    },
+    {
+      "productId": 27,
+      "userId": 105,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-09-18T14:00:00Z"
+    },
+    {
+      "productId": 27,
+      "userId": 106,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-08-23T14:00:00Z"
+    },
+    {
+      "productId": 27,
+      "userId": 107,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-07-03T14:00:00Z"
+    },
+    {
+      "productId": 27,
+      "userId": 108,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-06-08T14:00:00Z"
+    },
+    {
+      "productId": 28,
+      "userId": 110,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-09-25T14:00:00Z"
+    },
+    {
+      "productId": 28,
+      "userId": 111,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-08-05T14:00:00Z"
+    },
+    {
+      "productId": 29,
+      "userId": 103,
+      "rating": 5,
+      "content": "Barbeia rente e não irrita a pele.",
+      "createdAt": "2026-09-07T14:00:00Z"
+    },
+    {
+      "productId": 29,
+      "userId": 104,
+      "rating": 4,
+      "content": "Gostei bastante, voltaria a comprar.",
+      "createdAt": "2026-08-12T14:00:00Z"
+    },
+    {
+      "productId": 29,
+      "userId": 105,
+      "rating": 5,
+      "content": "Qualidade impecável, recomendo a todos.",
+      "createdAt": "2026-07-17T14:00:00Z"
+    },
+    {
+      "productId": 29,
+      "userId": 106,
+      "rating": 3,
+      "content": "Demorou um pouco para chegar, mas o produto é bom.",
+      "createdAt": "2026-06-22T14:00:00Z"
+    },
+    {
+      "productId": 30,
+      "userId": 108,
+      "rating": 5,
+      "content": "Mantém a água gelada o dia inteiro.",
+      "createdAt": "2026-09-14T14:00:00Z"
+    },
+    {
+      "productId": 30,
+      "userId": 109,
+      "rating": 5,
+      "content": "Entrega rápida e bem embalado.",
+      "createdAt": "2026-08-19T14:00:00Z"
+    },
+    {
+      "productId": 30,
+      "userId": 110,
+      "rating": 4,
+      "content": "O custo-benefício é ótimo.",
+      "createdAt": "2026-07-24T14:00:00Z"
+    },
+    {
+      "productId": 30,
+      "userId": 111,
+      "rating": 4,
+      "content": "O design é bonito e funcional.",
+      "createdAt": "2026-06-04T14:00:00Z"
+    },
+    {
+      "productId": 30,
+      "userId": 112,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-05-09T14:00:00Z"
+    },
+    {
+      "productId": 31,
+      "userId": 101,
+      "rating": 4,
+      "content": "Montagem simples, as crianças adoraram.",
+      "createdAt": "2026-09-21T14:00:00Z"
+    },
+    {
+      "productId": 31,
+      "userId": 102,
+      "rating": 5,
+      "content": "Produto excelente, superou minhas expectativas!",
+      "createdAt": "2026-08-26T14:00:00Z"
+    },
+    {
+      "productId": 31,
+      "userId": 103,
+      "rating": 4,
+      "content": "Atendeu ao que eu precisava no dia a dia.",
+      "createdAt": "2026-07-06T14:00:00Z"
+    }
+  ]
+}

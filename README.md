@@ -117,7 +117,7 @@ EXPO_PUBLIC_API_URL=http://localhost:3001
 EXPO_PUBLIC_API_URL=http://SEU_IP_LOCAL:3001
 ```
 
-A variável é obrigatória — sem ela, [marketplace.ts](src/shared/api/marketplace.ts) falha na inicialização com uma mensagem explicando o que configurar.
+A variável é obrigatória — sem ela, [connection.ts](src/shared/api/connection.ts) falha na inicialização com uma mensagem explicando o que configurar.
 
 ### Execução
 
@@ -125,8 +125,17 @@ A variável é obrigatória — sem ela, [marketplace.ts](src/shared/api/marketp
 yarn start     # servidor de desenvolvimento
 yarn android   # executa no Android
 yarn ios       # executa no iOS (apenas macOS)
-yarn web       # executa na web
+yarn web       # demonstração no navegador, sem API
+yarn build:demo # versão web usada no portfólio (gera dist-demo/)
 ```
+
+### Versão web
+
+O mesmo app roda no navegador com React Native Web, só como demonstração no [portfólio](https://enzofelyx-dev.vercel.app/apps/marketplace-app). O produto continua sendo o app de Android e iOS.
+
+- **Sem servidor:** um adapter do Axios ([demoAdapter.ts](src/web/api/demoAdapter.ts)) responde com as mesmas rotas e formatos da API. Client, interceptors, services e React Query são os do celular.
+- **Dados:** o catálogo e as fotos vêm do repositório da API do desafio. Conta, carrinho e pedidos ficam só no navegador; a senha e o número completo do cartão nunca são guardados.
+- **O que é nativo** troca de arquivo só na web, em `.web.ts` e em `src/web/` (ligado no `metro.config.js`): folha de baixo, animação da pilha, notificações e OneSignal.
 
 ### Testes
 
@@ -135,7 +144,7 @@ yarn typecheck   # checagem de tipos
 yarn test        # testes com Jest (jest-expo) e React Native Testing Library
 ```
 
-A suíte cobre as regras e a store do carrinho, a formatação (preço, telefone, nota e cartão) e o fluxo de filtros do catálogo, simulando só a fronteira com a API. O [GitHub Actions](.github/workflows/ci.yml) roda os dois comandos a cada push.
+A suíte cobre as regras e a store do carrinho, a formatação (preço, telefone, nota e cartão), o fluxo de filtros do catálogo, simulando só a fronteira com a API, e a API da demonstração web. O [GitHub Actions](.github/workflows/ci.yml) roda os dois comandos a cada push.
 
 ## Arquitetura em Detalhe
 

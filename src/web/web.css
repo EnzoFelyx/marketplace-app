@@ -1,0 +1,12 @@
+/* Só na web. O campo de texto mostra o foco na própria linha, como no celular, e encolhe para caber ao
+   lado de outro (Vencimento e CVV): no navegador ele tem uma largura mínima própria. */
+input,
+textarea {
+  min-width: 0;
+  outline: none;
+}
+
+body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}

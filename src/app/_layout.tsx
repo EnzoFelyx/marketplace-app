@@ -1,3 +1,4 @@
+import '@/web/setup';
 import { Modal } from '@/components/Modal';
 import { queryClient } from '@/shared/queries/query-client';
 import { QueryClientProvider } from '@tanstack/react-query';

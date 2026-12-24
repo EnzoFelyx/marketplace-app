@@ -3,6 +3,7 @@ import { AuthResponse } from "../interface/http/auth-response";
 import { LoginHTTPParams } from "../interface/http/login";
 import { RegisterHTTPParams } from "../interface/http/register";
 import { UploadAvatarResponse } from "../interface/http/upload-avatar";
+import { toAvatarPart } from "../utils/avatar-part";
 
 export const register = async (userData: RegisterHTTPParams) => {
 
@@ -24,11 +25,7 @@ export const login = async (userData: LoginHTTPParams) => {
 export const uploadAvatar = async (avatarURI: string) => {
     const formData = new FormData()
 
-    formData.append("avatar", {
-        uri: avatarURI,
-        type: "image/jpeg",
-        name: "avatar.jpeg"
-    } as unknown as Blob)
+    formData.append("avatar", toAvatarPart(avatarURI))
 
    const { data } = await marketPlaceApi.post<UploadAvatarResponse>(
     "/user/avatar",

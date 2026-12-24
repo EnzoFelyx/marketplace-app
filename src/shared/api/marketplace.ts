@@ -1,21 +1,9 @@
 import axios, { AxiosInstance, InternalAxiosRequestConfig } from "axios";
 import { sessionService } from "../services/session.service";
 import { useUserStore } from "../store/user-store";
+import { adapter, baseURL } from "./connection";
 
-const getBaseUrl = () => {
-    // Precisa ser acessado por dot notation para o Expo inlinar o valor no bundle.
-    const url = process.env.EXPO_PUBLIC_API_URL
-
-    if (!url) {
-        throw new Error(
-            "EXPO_PUBLIC_API_URL não definida. Copie .env.example para .env.local e informe o endereço da API."
-        )
-    }
-
-    return url
-}
-
-export const baseURL = getBaseUrl()
+export { baseURL }
 
 const REFRESH_URL = "/auth/refresh"
 
@@ -29,6 +17,7 @@ export class MarketPlaceApiClient {
     constructor() {
         this.instance = axios.create({
             baseURL,
+            adapter,
         })
         this.setupInterceptors()
     }

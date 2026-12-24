@@ -2,11 +2,14 @@ import { colors } from "@/styles/colors";
 import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router/js-tabs";
 import { ComponentProps } from "react";
-import { ColorValue } from "react-native";
+import { ColorValue, Platform } from "react-native";
 
 type IoniconName = ComponentProps<typeof Ionicons>["name"];
 
 const TAB_ICON_SIZE = 25;
+
+// No navegador não há a barra de gestos do sistema embaixo das abas
+const TAB_BAR_HEIGHT = Platform.OS === "web" ? 84 : 110;
 
 // No RN 0.88 o ColorValue aceita null e number; o Ionicons só aceita string
 const TabBarIcon = ({ name, color }: { name: IoniconName; color: ColorValue }) => (
@@ -19,7 +22,7 @@ export default function TabLayout() {
         screenOptions={{
             headerShown: false,
             tabBarStyle: {
-                height: 110,
+                height: TAB_BAR_HEIGHT,
                 paddingTop: 16,
             }
         }}

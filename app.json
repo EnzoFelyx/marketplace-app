@@ -9,7 +9,7 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.anonymous.marketplace-app",
+      "bundleIdentifier": "com.enzofelyx.marketplaceapp",
       "appleTeamId": "8T52SZS49C",
       "infoPlist": {
         "OneSignal_suppress_launch_urls": true

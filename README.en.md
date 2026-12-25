@@ -136,6 +136,7 @@ The same app runs in the browser with React Native Web, only as a demo in my [po
 - **No server:** an Axios adapter ([demoAdapter.ts](src/web/api/demoAdapter.ts)) answers with the same routes and shapes as the API. The client, interceptors, services and React Query are the mobile ones.
 - **Data:** the catalog and photos come from the challenge API repository. Account, cart and orders stay in the browser; the password and the full card number are never stored.
 - **Native parts** are swapped only on the web, in `.web.ts` files and `src/web/` (wired in `metro.config.js`): bottom sheet, stack animation, notifications and OneSignal.
+- **Transparent status bar:** in the browser, content scrolls underneath it ([useTopInset.web.ts](src/shared/hooks/useTopInset.web.ts)). On the phone, `SafeAreaView` still handles the top.
 
 ### Tests
 

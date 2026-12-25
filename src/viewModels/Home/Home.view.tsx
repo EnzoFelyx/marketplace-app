@@ -1,3 +1,4 @@
+import { useTopInset } from "@/shared/hooks/useTopInset"
 import { colors } from "@/styles/colors"
 import { FC } from "react"
 import { FlatList, Platform, RefreshControl } from "react-native"
@@ -20,9 +21,12 @@ export const HomeView: FC<ReturnType<typeof useHomeViewModel>> = ({
     searchInputText
 }) => {
 
+    const { edges, contentTop } = useTopInset()
+
     return (
-        <SafeAreaView className="flex-1" edges={["top"]}>
+        <SafeAreaView className="flex-1" edges={edges}>
             <FlatList
+                contentContainerStyle={{ paddingTop: contentTop }}
                 contentContainerClassName={`px-[16px] ${Platform.OS === "ios" ? "" : "pb-[120px]"}`}
                 data={products}
                 numColumns={2}

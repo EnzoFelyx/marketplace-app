@@ -136,6 +136,7 @@ O mesmo app roda no navegador com React Native Web, só como demonstração no [
 - **Sem servidor:** um adapter do Axios ([demoAdapter.ts](src/web/api/demoAdapter.ts)) responde com as mesmas rotas e formatos da API. Client, interceptors, services e React Query são os do celular.
 - **Dados:** o catálogo e as fotos vêm do repositório da API do desafio. Conta, carrinho e pedidos ficam só no navegador; a senha e o número completo do cartão nunca são guardados.
 - **O que é nativo** troca de arquivo só na web, em `.web.ts` e em `src/web/` (ligado no `metro.config.js`): folha de baixo, animação da pilha, notificações e OneSignal.
+- **Barra de status transparente:** no navegador, o conteúdo rola por baixo dela ([useTopInset.web.ts](src/shared/hooks/useTopInset.web.ts)). No celular, a `SafeAreaView` segue cuidando do topo.
 
 ### Testes
 

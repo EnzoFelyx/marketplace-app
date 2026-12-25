@@ -1,4 +1,18 @@
-/* Só na web. O campo de texto mostra o foco na própria linha, como no celular, e encolhe para caber ao
+/* Só na web. No celular, o rem do NativeWind vale 14 pontos; o do navegador vale 16 e deixaria tudo maior. */
+html {
+  font-size: 14px;
+}
+
+/* A barra de rolagem do navegador não existe no app e tira espaço da tela. */
+* {
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/* O campo de texto mostra o foco na própria linha, como no celular, e encolhe para caber ao
    lado de outro (Vencimento e CVV): no navegador ele tem uma largura mínima própria. */
 input,
 textarea {
@@ -6,7 +20,21 @@ textarea {
   outline: none;
 }
 
+/* O texto de exemplo dos campos na cor do iPhone, em vez da cor do texto. */
+::placeholder {
+  color: #c4c4c6 !important;
+  opacity: 1;
+}
+
 body {
   overscroll-behavior: none;
   -webkit-tap-highlight-color: transparent;
+}
+
+/* Com menos de 16px, o Safari do iPhone dá zoom na página quando o campo ganha foco. */
+@supports (-webkit-touch-callout: none) {
+  input,
+  textarea {
+    font-size: 16px !important;
+  }
 }

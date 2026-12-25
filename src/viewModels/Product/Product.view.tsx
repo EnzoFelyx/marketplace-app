@@ -36,10 +36,9 @@ export const ProductView: FC<ReturnType<typeof useProductViewModel>> = ({
                 data={comment}
                 renderItem={({ item }) => <CommentItem comment={item} />}
                 ListHeaderComponent={<Header productDetails={productDetails} handleOpenReview={handleOpenReview} />}
-                className="px-6"
                 onRefresh={handleRefetch}
                 refreshing={isRefetching}
-                contentContainerClassName="pb-6"
+                contentContainerClassName="px-6 pb-6"
                 ListFooterComponent={<ListFooter isLoadingMore={isFetchingNextPage} />}
                 ListEmptyComponent={<EmptyList isLoadingComments={getCommentsLoading} />}
                 onEndReached={handleEndReached}

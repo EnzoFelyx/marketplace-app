@@ -3,7 +3,7 @@ import { View } from "react-native"
 import { SafeAreaInsetsContext, useSafeAreaInsets } from "react-native-safe-area-context"
 import { StackLayer } from "./StackLayer"
 
-/** Sem barra de status no navegador, esta margem fica no lugar da área segura do celular. */
+/** Na tela cheia do navegador não há área segura: esta margem fica no lugar dela. */
 const TOP_INSET = 12
 
 interface Props {

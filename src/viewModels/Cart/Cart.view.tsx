@@ -1,5 +1,5 @@
 import { FC } from "react";
-import { FlatList } from "react-native";
+import { FlatList, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { CartCard } from "./components/CartCard";
 import { EmptyCart } from "./components/EmptyCart";
@@ -25,7 +25,7 @@ export const CartView: FC<ReturnType<typeof useCartViewModel>> = ({
                 ListFooterComponent={products.length > 0 ?
                     <CartFooter openCartBottomSheet={openCartBottomSheet} /> : undefined
                 }
-                contentContainerClassName="px-[16px]"
+                contentContainerClassName={`px-[16px] ${Platform.OS === "web" ? "pb-[120px]" : ""}`}
             />
         </SafeAreaView>
     )

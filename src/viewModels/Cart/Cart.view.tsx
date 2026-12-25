@@ -1,3 +1,4 @@
+import { useTopInset } from "@/shared/hooks/useTopInset";
 import { FC } from "react";
 import { FlatList, Platform } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -13,10 +14,12 @@ export const CartView: FC<ReturnType<typeof useCartViewModel>> = ({
     openCartBottomSheet,
 }) => {
 
+    const { edges, contentTop } = useTopInset();
 
     return (
-        <SafeAreaView className="flex-1" edges={["top"]}>
+        <SafeAreaView className="flex-1" edges={edges}>
             <FlatList
+                contentContainerStyle={{ paddingTop: contentTop }}
                 data={products}
                 renderItem={({ item }) => <CartCard product={item} />}
                 keyExtractor={({ id }) => `product-cart-id-${id}`}

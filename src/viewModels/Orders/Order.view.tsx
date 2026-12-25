@@ -1,3 +1,4 @@
+import { useTopInset } from "@/shared/hooks/useTopInset"
 import { FC } from "react"
 import { FlatList, Platform, Text, View } from "react-native"
 import { useOrdersViewModel } from "./useOrder.viewModel"
@@ -14,12 +15,15 @@ export const OrderView: FC<ReturnType<typeof useOrdersViewModel>> = ({
     isLoading
 }) => {
 
+    const { edges, contentTop } = useTopInset()
+
     if (error) return <ErrorOrders />
     if (isLoading) return <LoadingOrder />
 
     return (
-        <SafeAreaView className="flex-1" edges={["top"]}>
+        <SafeAreaView className="flex-1" edges={edges}>
             <FlatList
+                contentContainerStyle={{ paddingTop: contentTop }}
                 contentContainerClassName={`px-[16px] ${Platform.OS === "ios" ? "" : "pb-[120px]"}`}
                 data={orders}
                 renderItem={({ item: order }) => <OrderItem order={order} />}

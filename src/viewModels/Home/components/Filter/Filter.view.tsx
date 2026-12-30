@@ -48,7 +48,7 @@ export const FilterView: FC<ReturnType<typeof useFilterViewModel>> = ({
 
                     <View className="flex-1">
                         <Input
-                            placeholder="De"
+                            placeholder="Até"
                             onChangeText={handleValueMaxChange}
                             keyboardType="numeric"
                             containerClassName="w-[90%]"
